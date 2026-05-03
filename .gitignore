@@ -1,0 +1,6 @@
+data/*.csv
+data/*.arff
+images/*.png
+.venv/
+__pycache__/
+.DS_Store
